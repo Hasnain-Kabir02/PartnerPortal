@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Betopia Limited — Partner Portal</title>
+  <meta name="description" content="AI-powered Partner Portal for enterprise sales and partnership teams">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- LOGIN SCREEN -->
+  <div id="login-screen">
+    <div class="login-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-icon"><i data-lucide="hexagon" class="logo-hex"></i><span class="logo-b">B</span></div>
+        <h1>Betopia<span>Limited</span></h1>
+        <p class="login-subtitle">Partner Portal</p>
+      </div>
+      <form id="login-form" autocomplete="off">
+        <div class="input-group">
+          <i data-lucide="mail"></i>
+          <input type="email" id="login-email" placeholder="Email address" value="partner@betopia.io" required>
+        </div>
+        <div class="input-group">
+          <i data-lucide="lock"></i>
+          <input type="password" id="login-password" placeholder="Password" value="••••••••" required>
+        </div>
+        <div class="login-options">
+          <label class="checkbox-wrap"><input type="checkbox" checked><span class="checkmark"></span> Remember me</label>
+          <a href="#">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn-primary btn-login" id="login-btn">
+          <span>Sign In</span><i data-lucide="arrow-right"></i>
+        </button>
+      </form>
+      <div class="login-divider"><span>or continue with</span></div>
+      <div class="social-login">
+        <button class="btn-social"><svg viewBox="0 0 24 24" width="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Google</button>
+        <button class="btn-social"><svg viewBox="0 0 24 24" width="20"><path fill="currentColor" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg> GitHub</button>
+        <button class="btn-social"><svg viewBox="0 0 24 24" width="20"><path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- APP SHELL -->
+  <div id="app" class="hidden">
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-icon logo-sm"><i data-lucide="hexagon" class="logo-hex"></i><span class="logo-b">B</span></div>
+        <span class="sidebar-brand">Betopia</span>
+        <button id="sidebar-toggle" class="icon-btn"><i data-lucide="panel-left-close"></i></button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-page="dashboard"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a>
+        <a href="#" class="nav-item" data-page="pipeline"><i data-lucide="kanban"></i><span>Pipeline</span></a>
+        <a href="#" class="nav-item" data-page="partners"><i data-lucide="users"></i><span>Partners</span></a>
+        <a href="#" class="nav-item" data-page="analytics"><i data-lucide="bar-chart-3"></i><span>Analytics</span></a>
+        <a href="#" class="nav-item" data-page="notifications"><i data-lucide="bell"></i><span>Notifications</span><span class="nav-badge">5</span></a>
+        <a href="#" class="nav-item" data-page="settings"><i data-lucide="settings"></i><span>Settings</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="avatar">AK</div>
+          <div class="user-info"><span class="user-name">Alex Kim</span><span class="user-role">Partner Manager</span></div>
+        </div>
+        <button id="logout-btn" class="icon-btn" title="Sign out"><i data-lucide="log-out"></i></button>
+      </div>
+    </aside>
+
+    <!-- TOP BAR -->
+    <header id="topbar">
+      <button id="mobile-menu-btn" class="icon-btn"><i data-lucide="menu"></i></button>
+      <div class="topbar-search">
+        <i data-lucide="search"></i>
+        <input type="text" placeholder="Search deals, partners, tasks…" id="global-search">
+        <kbd>⌘K</kbd>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="theme-toggle" title="Toggle theme"><i data-lucide="moon"></i></button>
+        <button class="icon-btn notif-btn" id="notif-toggle" title="Notifications"><i data-lucide="bell"></i><span class="notif-dot"></span></button>
+        <div class="avatar topbar-avatar">AK</div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+      <!-- DASHBOARD PAGE -->
+      <section id="page-dashboard" class="page active">
+        <div class="page-header">
+          <div><h1>Good morning, Alex 👋</h1><p class="page-subtitle">Here's what's happening with your partnerships today.</p></div>
+          <div class="page-actions"><button class="btn-primary"><i data-lucide="download"></i> Export Report</button></div>
+        </div>
+        <!-- AI Insights Banner -->
+        <div class="ai-insight-banner">
+          <div class="ai-glow"></div>
+          <div class="ai-icon"><i data-lucide="sparkles"></i></div>
+          <div class="ai-insight-content">
+            <h3>AI Insights</h3>
+            <p id="ai-insight-text">3 deals are at risk of stalling. Acme Corp hasn't responded in 5 days — suggest a follow-up call. Revenue is trending 12% above Q2 forecast.</p>
+          </div>
+          <button class="btn-ghost" id="ai-action-btn"><i data-lucide="arrow-right"></i> View Actions</button>
+        </div>
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-icon blue"><i data-lucide="dollar-sign"></i></div><div class="kpi-data"><span class="kpi-value" data-count="2840000">$0</span><span class="kpi-label">Total Revenue</span></div><span class="kpi-trend up"><i data-lucide="trending-up"></i> 12.5%</span></div>
+          <div class="kpi-card"><div class="kpi-icon cyan"><i data-lucide="handshake"></i></div><div class="kpi-data"><span class="kpi-value" data-count="147">0</span><span class="kpi-label">Active Deals</span></div><span class="kpi-trend up"><i data-lucide="trending-up"></i> 8.2%</span></div>
+          <div class="kpi-card"><div class="kpi-icon purple"><i data-lucide="users"></i></div><div class="kpi-data"><span class="kpi-value" data-count="64">0</span><span class="kpi-label">Partners</span></div><span class="kpi-trend up"><i data-lucide="trending-up"></i> 5.1%</span></div>
+          <div class="kpi-card"><div class="kpi-icon green"><i data-lucide="target"></i></div><div class="kpi-data"><span class="kpi-value" data-count="34" data-suffix="%">0%</span><span class="kpi-label">Conversion Rate</span></div><span class="kpi-trend down"><i data-lucide="trending-down"></i> 2.3%</span></div>
+        </div>
+        <!-- Charts Row -->
+        <div class="charts-row">
+          <div class="card chart-card wide"><div class="card-header"><h3>Revenue Overview</h3><div class="card-tabs"><button class="tab active" data-range="6m">6M</button><button class="tab" data-range="1y">1Y</button><button class="tab" data-range="all">All</button></div></div><canvas id="revenueChart"></canvas></div>
+          <div class="card chart-card"><div class="card-header"><h3>Lead Conversion</h3></div><canvas id="conversionChart"></canvas></div>
+        </div>
+        <!-- Bottom Row -->
+        <div class="dashboard-bottom">
+          <div class="card"><div class="card-header"><h3>Upcoming Tasks</h3><a href="#" class="link">View all</a></div>
+            <div class="task-list">
+              <div class="task-item"><span class="task-dot red"></span><div class="task-info"><span class="task-title">Follow up with Acme Corp</span><span class="task-time">Today, 2:00 PM</span></div><span class="task-tag urgent">Urgent</span></div>
+              <div class="task-item"><span class="task-dot yellow"></span><div class="task-info"><span class="task-title">Review Q2 partner report</span><span class="task-time">Today, 4:30 PM</span></div><span class="task-tag">Medium</span></div>
+              <div class="task-item"><span class="task-dot blue"></span><div class="task-info"><span class="task-title">Onboard TechVista Solutions</span><span class="task-time">Tomorrow, 10:00 AM</span></div><span class="task-tag">Normal</span></div>
+              <div class="task-item"><span class="task-dot green"></span><div class="task-info"><span class="task-title">Submit commission payout</span><span class="task-time">May 19, 9:00 AM</span></div><span class="task-tag">Normal</span></div>
+            </div>
+          </div>
+          <div class="card"><div class="card-header"><h3>AI Recommendations</h3><div class="ai-badge"><i data-lucide="sparkles"></i> AI</div></div>
+            <div class="rec-list">
+              <div class="rec-item"><div class="rec-icon"><i data-lucide="phone-call"></i></div><div class="rec-info"><span class="rec-title">Call Sarah at NovaTech</span><span class="rec-desc">Deal has been idle for 4 days. 78% close probability if contacted today.</span></div></div>
+              <div class="rec-item"><div class="rec-icon"><i data-lucide="mail"></i></div><div class="rec-info"><span class="rec-title">Send proposal to BluePeak</span><span class="rec-desc">They viewed pricing page 3x this week. High buying intent detected.</span></div></div>
+              <div class="rec-item"><div class="rec-icon"><i data-lucide="gift"></i></div><div class="rec-info"><span class="rec-title">Upsell CloudSync tier upgrade</span><span class="rec-desc">Usage is at 92% capacity. Suggest Enterprise plan — $45K ARR increase.</span></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PIPELINE PAGE -->
+      <section id="page-pipeline" class="page">
+        <div class="page-header"><div><h1>Sales Pipeline</h1><p class="page-subtitle">Drag deals between stages to update progress.</p></div>
+          <div class="page-actions"><button class="btn-outline"><i data-lucide="filter"></i> Filter</button><button class="btn-primary"><i data-lucide="plus"></i> New Deal</button></div>
+        </div>
+        <div class="pipeline-board" id="pipeline-board">
+          <div class="pipeline-col" data-stage="new"><div class="col-header"><span class="stage-dot new"></span><h4>New Lead</h4><span class="col-count">4</span></div><div class="col-cards" data-stage="new"></div></div>
+          <div class="pipeline-col" data-stage="qualified"><div class="col-header"><span class="stage-dot qualified"></span><h4>Qualified</h4><span class="col-count">3</span></div><div class="col-cards" data-stage="qualified"></div></div>
+          <div class="pipeline-col" data-stage="proposal"><div class="col-header"><span class="stage-dot proposal"></span><h4>Proposal</h4><span class="col-count">2</span></div><div class="col-cards" data-stage="proposal"></div></div>
+          <div class="pipeline-col" data-stage="negotiation"><div class="col-header"><span class="stage-dot negotiation"></span><h4>Negotiation</h4><span class="col-count">2</span></div><div class="col-cards" data-stage="negotiation"></div></div>
+          <div class="pipeline-col" data-stage="won"><div class="col-header"><span class="stage-dot won"></span><h4>Closed Won</h4><span class="col-count">3</span></div><div class="col-cards" data-stage="won"></div></div>
+        </div>
+      </section>
+
+      <!-- PARTNERS PAGE -->
+      <section id="page-partners" class="page">
+        <div class="page-header"><div><h1>Partner Management</h1><p class="page-subtitle">Monitor and manage your partner ecosystem.</p></div>
+          <div class="page-actions"><button class="btn-outline"><i data-lucide="download"></i> Export</button><button class="btn-primary"><i data-lucide="user-plus"></i> Add Partner</button></div>
+        </div>
+        <div class="partner-stats">
+          <div class="stat-pill"><span class="stat-num">64</span> Total</div>
+          <div class="stat-pill gold"><span class="stat-num">12</span> Gold</div>
+          <div class="stat-pill silver"><span class="stat-num">24</span> Silver</div>
+          <div class="stat-pill bronze"><span class="stat-num">28</span> Bronze</div>
+        </div>
+        <div class="partner-grid" id="partner-grid"></div>
+        <div class="card" style="margin-top:1.5rem"><div class="card-header"><h3>Performance Leaderboard</h3><div class="card-tabs"><button class="tab active">This Month</button><button class="tab">Quarter</button><button class="tab">Year</button></div></div>
+          <table class="data-table" id="leaderboard-table">
+            <thead><tr><th>#</th><th>Partner</th><th>Tier</th><th>Deals Closed</th><th>Revenue</th><th>Commission</th><th>Score</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ANALYTICS PAGE -->
+      <section id="page-analytics" class="page">
+        <div class="page-header"><div><h1>Analytics & Reporting</h1><p class="page-subtitle">Data-driven insights for smarter decisions.</p></div>
+          <div class="page-actions"><button class="btn-outline"><i data-lucide="calendar"></i> Last 30 Days</button><button class="btn-primary"><i data-lucide="download"></i> Download PDF</button></div>
+        </div>
+        <div class="analytics-kpis">
+          <div class="kpi-card mini"><span class="kpi-value">$4.2M</span><span class="kpi-label">Pipeline Value</span><span class="kpi-trend up"><i data-lucide="trending-up"></i> 18%</span></div>
+          <div class="kpi-card mini"><span class="kpi-value">$1.8M</span><span class="kpi-label">Closed Revenue</span><span class="kpi-trend up"><i data-lucide="trending-up"></i> 22%</span></div>
+          <div class="kpi-card mini"><span class="kpi-value">28 days</span><span class="kpi-label">Avg. Sales Cycle</span><span class="kpi-trend down"><i data-lucide="trending-down"></i> 3d</span></div>
+          <div class="kpi-card mini"><span class="kpi-value">89%</span><span class="kpi-label">Partner Satisfaction</span><span class="kpi-trend up"><i data-lucide="trending-up"></i> 4%</span></div>
+        </div>
+        <div class="charts-row">
+          <div class="card chart-card wide"><div class="card-header"><h3>Sales Forecast</h3></div><canvas id="forecastChart"></canvas></div>
+          <div class="card chart-card"><div class="card-header"><h3>Deal Distribution</h3></div><canvas id="dealDistChart"></canvas></div>
+        </div>
+        <div class="charts-row">
+          <div class="card chart-card"><div class="card-header"><h3>Partner Growth</h3></div><canvas id="partnerGrowthChart"></canvas></div>
+          <div class="card chart-card wide"><div class="card-header"><h3>Regional Performance</h3></div><div class="region-grid" id="region-grid"></div></div>
+        </div>
+      </section>
+
+      <!-- NOTIFICATIONS PAGE -->
+      <section id="page-notifications" class="page">
+        <div class="page-header"><div><h1>Notifications</h1><p class="page-subtitle">Stay on top of everything.</p></div>
+          <div class="page-actions"><button class="btn-ghost" id="mark-all-read">Mark all as read</button></div>
+        </div>
+        <div class="notif-filters"><button class="tab active" data-filter="all">All</button><button class="tab" data-filter="unread">Unread</button><button class="tab" data-filter="deals">Deals</button><button class="tab" data-filter="partners">Partners</button><button class="tab" data-filter="system">System</button></div>
+        <div class="notif-list" id="notif-list"></div>
+      </section>
+
+      <!-- SETTINGS PAGE -->
+      <section id="page-settings" class="page">
+        <div class="page-header"><div><h1>Settings</h1><p class="page-subtitle">Manage your account and preferences.</p></div></div>
+        <div class="settings-grid">
+          <div class="settings-sidebar">
+            <a href="#" class="settings-nav-item active" data-section="profile"><i data-lucide="user"></i> Profile</a>
+            <a href="#" class="settings-nav-item" data-section="appearance"><i data-lucide="palette"></i> Appearance</a>
+            <a href="#" class="settings-nav-item" data-section="notif-settings"><i data-lucide="bell"></i> Notifications</a>
+            <a href="#" class="settings-nav-item" data-section="integrations"><i data-lucide="plug"></i> Integrations</a>
+            <a href="#" class="settings-nav-item" data-section="security"><i data-lucide="shield"></i> Security</a>
+          </div>
+          <div class="settings-content">
+            <div class="card">
+              <div class="card-header"><h3>Profile Information</h3></div>
+              <div class="settings-form">
+                <div class="form-row">
+                  <div class="input-group stacked"><label>First Name</label><input type="text" value="Alex"></div>
+                  <div class="input-group stacked"><label>Last Name</label><input type="text" value="Kim"></div>
+                </div>
+                <div class="form-row">
+                  <div class="input-group stacked"><label>Email</label><input type="email" value="alex.kim@betopia.io"></div>
+                  <div class="input-group stacked"><label>Role</label><input type="text" value="Partner Success Manager" disabled></div>
+                </div>
+                <div class="form-row">
+                  <div class="input-group stacked"><label>Timezone</label><select><option>UTC-8 (Pacific Time)</option><option selected>UTC-5 (Eastern Time)</option><option>UTC+0 (GMT)</option><option>UTC+6 (BST)</option></select></div>
+                  <div class="input-group stacked"><label>Language</label><select><option selected>English</option><option>Spanish</option><option>French</option></select></div>
+                </div>
+                <div class="form-actions"><button class="btn-primary">Save Changes</button><button class="btn-outline">Cancel</button></div>
+              </div>
+            </div>
+            <div class="card" style="margin-top:1.5rem">
+              <div class="card-header"><h3>Appearance</h3></div>
+              <div class="settings-form">
+                <div class="setting-row"><div><span class="setting-label">Dark Mode</span><span class="setting-desc">Toggle between light and dark themes</span></div><label class="toggle"><input type="checkbox" id="dark-mode-toggle" checked><span class="toggle-slider"></span></label></div>
+                <div class="setting-row"><div><span class="setting-label">Compact Sidebar</span><span class="setting-desc">Use icon-only sidebar</span></div><label class="toggle"><input type="checkbox" id="compact-sidebar-toggle"><span class="toggle-slider"></span></label></div>
+                <div class="setting-row"><div><span class="setting-label">Animations</span><span class="setting-desc">Enable smooth transitions</span></div><label class="toggle"><input type="checkbox" checked><span class="toggle-slider"></span></label></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- AI ASSISTANT FLOATING -->
+    <button id="ai-fab" title="AI Assistant"><i data-lucide="sparkles"></i></button>
+    <div id="ai-panel" class="hidden">
+      <div class="ai-panel-header">
+        <div class="ai-panel-title"><div class="ai-avatar"><i data-lucide="bot"></i></div><div><h4>Betopia AI</h4><span class="ai-status">Online • Ready to help</span></div></div>
+        <button class="icon-btn" id="ai-panel-close"><i data-lucide="x"></i></button>
+      </div>
+      <div class="ai-messages" id="ai-messages">
+        <div class="ai-msg bot"><div class="ai-msg-avatar"><i data-lucide="bot"></i></div><div class="ai-msg-body"><p>Hello Alex! 👋 I'm your AI assistant. I can help you with deal insights, email drafts, meeting summaries, and more. What would you like to do?</p><div class="ai-suggestions"><button class="ai-suggest-btn">📊 Show pipeline summary</button><button class="ai-suggest-btn">✉️ Draft follow-up email</button><button class="ai-suggest-btn">🔮 Forecast Q3 revenue</button><button class="ai-suggest-btn">⚠️ Show at-risk deals</button></div></div></div>
+      </div>
+      <div class="ai-input-area">
+        <input type="text" id="ai-input" placeholder="Ask me anything…">
+        <button class="ai-send-btn" id="ai-send"><i data-lucide="send"></i></button>
+      </div>
+    </div>
+
+    <!-- NOTIFICATION SLIDE PANEL -->
+    <div id="notif-panel" class="hidden">
+      <div class="notif-panel-header"><h4>Notifications</h4><button class="icon-btn" id="notif-panel-close"><i data-lucide="x"></i></button></div>
+      <div class="notif-panel-list" id="notif-panel-list"></div>
+    </div>
+    <div id="overlay" class="hidden"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

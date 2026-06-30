@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Local env files
+.env
+.env.local
+.env.development
+.env.production
+
+# Build output
+dist/
+build/
+client/dist/
+
+# Log files and locks
+*.log
+*.pid
+package-lock.json
+client/package-lock.json
+server/package-lock.json
+
+# IDE config
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
